@@ -35,7 +35,7 @@ logger = logging.getLogger('main')
 RUN_ERRORS = []
 GFRIENDS_FILETREE_URL = 'https://raw.githubusercontent.com/gfriends/gfriends/master/Filetree.json'
 GFRIENDS_CONTENT_BASE = 'https://raw.githubusercontent.com/gfriends/gfriends/master/Content'
-GFRIENDS_LOCAL_FILETREE = R'Z:\新建文件夹\Gfriends-Inputer-Windows-v3.04\Getter\Filetree.json'
+GFRIENDS_LOCAL_FILETREE = os.getenv('JAVSP_GFRIENDS_FILETREE', '')
 gfriends_avatar_index = None
 MOVIE_FOLDER_NAME_MODES = ('template', 'num', 'num_attr', 'num_title', 'num_rawtitle')
 
